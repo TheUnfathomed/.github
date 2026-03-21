@@ -14,4 +14,4 @@
 
   ### Links
 
-  [Website](https://theunfathomed.org) · [Donate](https://theunfathomed.org)
+  [Hugging Face](https://huggingface.co/Unfathomed) · [Website](https://theunfathomed.org) · [Donate](https://theunfathomed.org)
